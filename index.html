@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Anatomía - Master Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="pngtree-caduceus-medical-symbol-medicine-medical-picture-image_13042662.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #0f172a; color: #f1f5f9; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .text-gradient { background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glow-button { box-shadow: 0 0 20px rgba(34, 197, 94, 0.4); }
+        .timer-box { background: #ef4444; color: white; padding: 4px 8px; border-radius: 6px; font-weight: 800; box-shadow: 0 0 15px rgba(239, 68, 68, 0.3); }
+        .qr-container { border: 2px dashed #38bdf8; background: #1e293b; }
+    </style>
+</head>
+<body class="pb-10">
+
+    <div class="w-full flex justify-center pt-8 px-6">
+        <div class="max-w-md w-full rounded-2xl overflow-hidden shadow-2xl border border-slate-700">
+            <img src="Flyer Anatomia.png" alt="Manual de Anatomía" class="w-full h-auto">
+        </div>
+    </div>
+
+    <header class="py-8 px-6 text-center">
+        <h1 class="text-3xl font-extrabold mb-4 leading-tight">
+            🩺 <span class="text-gradient">Domina la Anatomía</span> <br> de Forma Profesional
+        </h1>
+        <p class="text-slate-400 text-sm max-w-xs mx-auto">
+            La guía interactiva definitiva diseñada para estudiantes de salud en universidades e institutos del Perú. 🇵🇪
+        </p>
+    </header>
+
+    <section class="px-6 flex justify-center mb-8">
+        <div class="glass p-4 rounded-2xl w-full max-w-xs text-center border-blue-500/30">
+            <p class="text-[10px] uppercase tracking-[2px] text-blue-400 mb-2 font-bold">La oferta expira en:</p>
+            <div id="countdown" class="text-2xl font-mono flex justify-center gap-2 items-center">
+                <span id="hours" class="timer-box">01</span>
+                <span class="text-blue-500">:</span>
+                <span id="minutes" class="timer-box">09</span>
+                <span class="text-blue-500">:</span>
+                <span id="seconds" class="timer-box">00</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 mb-10">
+        <div class="glass p-6 rounded-3xl border border-slate-700">
+            <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
+                <span class="text-blue-500 text-xl">🚀</span> ¿Qué vas a lograr?
+            </h3>
+            <ul class="space-y-4 text-sm text-slate-300">
+                <li class="flex items-start gap-3">
+                    <span class="text-green-500">✔</span>
+                    Aprender los 10 sistemas anatómicos con resúmenes claros.
+                </li>
+                <li class="flex items-start gap-3">
+                    <span class="text-green-500">✔</span>
+                    Acceso a +190 páginas de contenido visual de alta calidad.
+                </li>
+                <li class="flex items-start gap-3">
+                    <span class="text-green-500">✔</span>
+                    Estudiar desde tu celular o tablet en cualquier momento.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="px-6 mb-12">
+        <h2 class="text-center text-xl font-bold mb-6">📸 Vistazo al Contenido</h2>
+        <div class="grid grid-cols-2 gap-4">
+            <div class="bg-slate-800 aspect-[3/4] rounded-xl overflow-hidden border border-slate-700">
+                <img src="F1.png" class="w-full h-full object-cover">
+            </div>
+            <div class="bg-slate-800 aspect-[3/4] rounded-xl overflow-hidden border border-slate-700">
+                <img src="F2.png" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 mb-10">
+        <div class="bg-slate-900 rounded-3xl p-8 border-2 border-blue-600/50 shadow-[0_0_30px_rgba(37,99,235,0.2)]">
+            <h2 class="text-center text-2xl font-bold mb-2">¡Aprovecha el 50% OFF!</h2>
+            <div class="text-center mb-6">
+                <span class="text-slate-500 line-through text-lg">S/ 20.00</span>
+                <span class="text-4xl font-black text-yellow-400 ml-3 underline underline-offset-8 italic">S/ 10.00</span>
+            </div>
+
+            <div class="qr-container p-4 rounded-2xl mb-6 text-center">
+                <p class="text-xs font-bold text-blue-400 mb-3 uppercase tracking-widest">Escanea aquí para pagar</p>
+                <div class="bg-white p-2 rounded-lg inline-block">
+                    <img src="YAPE.png" alt="QR Yape" class="w-44 h-44">
+                </div>
+                <p class="mt-3 text-[11px] text-slate-400">Paga con <strong>Yape</strong> o <strong>Plin</strong> de forma segura.</p>
+            </div>
+
+            <a href="https://wa.me/51947850172?text=Hola,%20ya%20realicé%20el%20pago%20de%2010%20soles%20por%20el%20Pack%20de%20Anatomía" 
+               class="glow-button flex items-center justify-center gap-3 w-full bg-green-600 hover:bg-green-500 text-white font-bold py-5 rounded-2xl text-lg transition-all transform hover:scale-105">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.025 3.204l-.665 2.41 2.47-.65c.895.53 1.91.82 2.937.821h.001c3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.587-5.765-5.768-5.765zm3.39 8.163c-.147.415-.85.763-1.173.81-.324.047-.732.085-2.22-.52-1.898-.77-3.12-2.704-3.215-2.83-.095-.127-.773-.974-.773-1.868 0-.893.468-1.333.636-1.517.168-.184.368-.23.49-.23h.353c.114 0 .265.013.385.295.123.29.423 1.033.46 1.107.037.074.062.16.012.26s-.075.162-.15.25c-.075.09-.157.198-.225.267-.075.074-.153.155-.065.305.088.15.39.64.838 1.038.577.514 1.062.675 1.212.75.15.075.238.063.325-.038.087-.1.375-.437.475-.588.1-.15.2-.125.337-.075s.875.412.1.487z"/></svg>
+                ENVIAR COMPROBANTE
+            </a>
+            <p class="text-center text-[10px] text-slate-500 mt-4 italic">El envío del PDF es inmediato tras confirmar el pago.</p>
+        </div>
+    </section>
+
+    <footer class="text-center text-slate-600 text-[10px] px-6">
+        &copy; 2026 Zen Byte
+    </footer>
+
+    <script>
+        // Lógica del Contador: 1h 09m 00s
+        let totalSeconds = (1 * 3600) + (9 * 60);
+
+        function updateTimer() {
+            const h = Math.floor(totalSeconds / 3600);
+            const m = Math.floor((totalSeconds % 3600) / 60);
+            const s = totalSeconds % 60;
+
+            document.getElementById('hours').innerText = h.toString().padStart(2, '0');
+            document.getElementById('minutes').innerText = m.toString().padStart(2, '0');
+            document.getElementById('seconds').innerText = s.toString().padStart(2, '0');
+
+            if (totalSeconds > 0) {
+                totalSeconds--;
+            } else {
+                clearInterval(timerInterval);
+            }
+        }
+
+        const timerInterval = setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
